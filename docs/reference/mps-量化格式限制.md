@@ -1,5 +1,6 @@
 # Apple MPS 上的量化格式限制
 
+> 状态：现行 ｜ 权威：否 ｜ 更新：2026-11-04
 **来源**：本项目 2026-11 实测（早期记录，迁移自 README）
 **适用**：M2 Mac mini 16GB / macOS + ComfyUI / Draw Things
 
